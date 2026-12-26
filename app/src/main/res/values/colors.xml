@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_deep">#0A0F1E</color>
+    <color name="bg_surface">#121A2F</color>
+    <color name="bg_surface_alt">#1A2440</color>
+    <color name="border_subtle">#243154</color>
+
+    <color name="accent_cyan">#22D3EE</color>
+    <color name="accent_cyan_dark">#0891B2</color>
+    <color name="accent_emerald">#34D399</color>
+    <color name="accent_amber">#FBBF24</color>
+    <color name="accent_coral">#FB7185</color>
+
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+
+    <color name="ic_launcher_background">#0A0F1E</color>
+</resources>

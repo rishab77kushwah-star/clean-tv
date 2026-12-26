@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- TV Screen Frame -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M24,30h60c3.3,0 6,2.7 6,6v32c0,3.3 -2.7,6 -6,6H24c-3.3,0 -6,-2.7 -6,-6V36c0,-3.3 2.7,-6 6,-6z" />
+    <!-- Inner Dark Screen -->
+    <path
+        android:fillColor="#0A0F1E"
+        android:pathData="M26,36h56v32H26z" />
+    <!-- TV Stand -->
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M42,78h24v4H42z" />
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M50,74h8v5h-8z" />
+    <!-- Sparkle inside screen -->
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M54,42l3.4,7.6 7.6,3.4 -7.6,3.4 -3.4,7.6 -3.4,-7.6 -7.6,-3.4 7.6,-3.4z" />
+</vector>
